@@ -11,7 +11,7 @@ import Grid  from '@mui/material/Grid';
 import { Card, CardActions, CardContent, CardMedia,TextField } from '@mui/material';
 
 
-export default  function AddLaptop({params}:{params: Promise<{id:string}>}) {
+export default  function AddLaptop() {
     const router = useRouter();
 
     const[brand,setBrand] = useState("");
