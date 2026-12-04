@@ -4,12 +4,14 @@ import Typography  from '@mui/material/Typography';
 import Stack from '@mui/material/Stack';
 import Button from '@mui/material/Button';
 import Grid  from '@mui/material/Grid';
+import { Card, CardActions, CardContent, CardMedia } from '@mui/material';
 type Product ={
     id:string;
     brand:string;
     model:string;
     price:number;
     description:string;
+    image:string;
 }
 
 export default async function AllProducts(){
@@ -20,7 +22,22 @@ export default async function AllProducts(){
              <Typography variant='h3' component="h1" align='center'>List of all products available in the database</Typography>
              <Grid container spacing={3}sx={{justifyContent:"center"}}>
                 {products.map((product)=>(
-                    <Typography variant='h3'>{product.id}</Typography>
+                    <Grid key={product.id}  size={{xs:12,sm:6,md:4}}>
+                        <Card sx={{height:"100%",display:'flex',flexDirection:'column'}}>
+                            <CardContent>
+                                <CardMedia component="img" image={product.image}/>
+                                <Typography variant='h5' component="h2">{product.brand} {product.model}</Typography>
+                                <Typography component="p">{product.description}</Typography>
+                                <Typography variant='h5' component="h2">price: €{product.price}</Typography>
+
+                            </CardContent>
+                            <CardActions>
+                                <Button variant='contained'>info</Button>
+                            </CardActions>
+                        </Card>
+
+                    </Grid>
+                    
                 ))}
              </Grid>
         </Container>
