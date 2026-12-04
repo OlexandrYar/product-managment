@@ -4,7 +4,7 @@ const nextConfig: NextConfig = {
   /* config options here */
   images:{
     remotePatterns:[
-      {protocol:"https",hostname:"rwaAssigment1.b-cdn.net"}
+      {protocol:"https",hostname:"rwaassigment1.b-cdn.net"}
     ],
   },
   experimental: {

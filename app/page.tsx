@@ -11,8 +11,8 @@ export default function Home() {
       <Typography variant='h3' component="h1" align='center'>Simple product managment app</Typography>
       <Typography variant='h4' component="h2" align='center'>In this app you can do the following:</Typography>
       <Stack direction="row" spacing={2} sx={{justifyContent:"center"}}>
-        <Button variant='contained' href='/allProducts'>See all the products</Button>
-        <Button variant='contained'>Add a product</Button>
+        <Button variant='contained' href='/products'>See all the products</Button>
+        <Button variant='contained' href='/addProduct'>Add a product</Button>
       </Stack>
     </Container>
   )

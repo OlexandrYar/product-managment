@@ -32,10 +32,10 @@ export default async function AllProducts(){
 
                             </CardContent>
                             <CardActions>
-                                <Button variant='contained'>info</Button>
+                                <Button variant='contained' href={`/products/info/${product.id}`}>info</Button>
+                                <Button variant='contained' href={`/products/edit/${product.id}`}>edit</Button>
                             </CardActions>
                         </Card>
-
                     </Grid>
                     
                 ))}
