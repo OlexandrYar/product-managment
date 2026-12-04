@@ -21,7 +21,7 @@ export async function GET(request:NextRequest){
         console.error(error);
         return NextResponse.json(
             {error:"Failed to retrieve product"},
-            {status:500}
+            {status:404}
         );
     }
 }
