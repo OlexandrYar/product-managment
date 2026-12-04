@@ -14,6 +14,7 @@ export default async function Home() {
       <Stack direction="row" spacing={2} sx={{justifyContent:"center"}}>
         <Button variant='contained' href='/products'>{redis.get("home_button1")}</Button>
         <Button variant='contained' href='/addProduct'>{redis.get("home_button2")}</Button>
+        <Button variant='contained' href='/admin'>{redis.get("home_button3")}</Button>
       </Stack>
     </Container>
   )

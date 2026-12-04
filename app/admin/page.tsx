@@ -1,6 +1,8 @@
+export const dynamic = "force-dynamic";
 import Container from '@mui/material/Container';
 import Typography from '@mui/material/Typography';
 import Grid from '@mui/material/Grid';
+import LineChart from "@/components/lineChart";
 
 type Product = {
     id: string;
@@ -43,9 +45,12 @@ export default async function AdminPage() {
             <Typography component="h2" variant='h4' align='center'>Performance</Typography>
             <Grid container spacing={4} sx={{ mt: 2 }}>
                 <Grid size={{ xs: 12, md: 6 }}>
+                    <Typography component="p">Chart using QuickChart API</Typography>
                     <img src={chartUrl} alt="Number of laptops per brand" style={{ width: "100%" }} />
                 </Grid>
                 <Grid size={{ xs: 12, md: 6 }}>
+                    <Typography component="p">Chart using Chart.js</Typography>
+                    <LineChart labels={Object.keys(counts)} values={Object.values(counts)} />
                 </Grid>
             </Grid>
         </Container>
